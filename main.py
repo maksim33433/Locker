@@ -4,7 +4,7 @@ import keyboard
 import ctypes
 import sys
 
-PASSWORD_HASH = hashlib.sha256(b"твой_пароль_здесь").hexdigest()
+PASSWORD_HASH = hashlib.sha256(b"2280").hexdigest()
 
 def is_admin():
     try:
